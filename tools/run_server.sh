@@ -39,8 +39,8 @@
 #   MODEL_PATH / NGRAM_PATH / NGRAM_RESIDENCY / NGRAM_CACHE_MIB (default: 16384)
 #   KV_DTYPE (default: int8; set k8v4 for >512K KV or RAM-resident N-gram)
 #   VISION (default: 0 for hc4, 1 for local-f4)
-#   SPEC_BACKEND (default: mtp; set dflash2 to use draft model), NGRAM_DRAFT_TOKENS (default: 31),
-#   NGRAM_MIN_MATCH (default: 8), INFERNIX_NGRAM_WIDTH_COST (optional override)
+#   SPEC_BACKEND (default: mtp; set dflash2 to use draft model), NGRAM_DRAFT_TOKENS (default: 15),
+#   NGRAM_MIN_MATCH (default: 4), INFERNIX_NGRAM_WIDTH_COST (optional override)
 #   THINKING_FLAG (default: empty), REASONING_EFFORT (default: medium)
 #   EXPERT_A4_ACTIVATIONS (default: 1 for FP4-Local)
 #   EXPERT_TAIL_SKIP (default: 0; set 8 for legacy rank-based tail skip)
@@ -57,8 +57,8 @@ MODELS_DIR="/opt/etc/models"
 DRAFT_PATH="${MODELS_DIR}/Qwen3.8-Flash-Next-DFlash2-Head/Qwen3.8-Flash-Next-DFlash2-Infernix.infernix"
 
 KV_DTYPE="${KV_DTYPE:-int8}"
-NGRAM_DRAFT_TOKENS="${NGRAM_DRAFT_TOKENS:-31}"
-NGRAM_MIN_MATCH="${NGRAM_MIN_MATCH:-8}"
+NGRAM_DRAFT_TOKENS="${NGRAM_DRAFT_TOKENS:-15}"
+NGRAM_MIN_MATCH="${NGRAM_MIN_MATCH:-4}"
 NGRAM_CACHE_MIB="${NGRAM_CACHE_MIB:-16384}"
 PREFILL_CHUNK="${PREFILL_CHUNK:-16384}"
 KV_CAPACITY="${KV_CAPACITY:-524288}"
